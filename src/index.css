@@ -1,0 +1,8 @@
+/* 引入 reset-css 重置浏览器默认样式 */
+@import 'reset-css';
+
+/* 引入 Tailwind CSS */
+@import 'tailwindcss';
+
+/* 引入 Semi Design 样式 */
+@import '@douyinfe/semi-ui-19/dist/css/semi.min.css';
